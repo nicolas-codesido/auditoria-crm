@@ -17,7 +17,7 @@ Datos ficticios: 48 campañas, 4.160 contactos, 15.300 envíos y 1.600 oportunid
 | Archivo | Qué es |
 |---|---|
 | [`Informe_auditoria_CRM.pdf`](Informe_auditoria_CRM.pdf) | Conclusiones para quien decide |
-| `02_auditoria.ipynb` | 54 reglas de calidad, índice, correcciones y cálculos |
+| `auditoria.ipynb` | 54 reglas de calidad, índice, correcciones y cálculos |
 | `extraccion_salesforce_campanas.xlsx` | Datos de partida |
 
 Para ejecutarlo: `pip install -r requirements.txt` y abrir el notebook.
