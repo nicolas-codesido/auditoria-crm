@@ -16,8 +16,8 @@ Datos ficticios: 48 campañas, 4.160 contactos, 15.300 envíos y 1.600 oportunid
 
 | Archivo | Qué es |
 |---|---|
-| [`Informe_auditoria_CRM.pdf`](Informe_auditoria_CRM.pdf) | Conclusiones para quien decide |
-| `auditoria.ipynb` | 54 reglas de calidad, índice, correcciones y cálculos |
-| `extraccion_salesforce_campanas.xlsx` | Datos de partida |
+| [`Informe_auditoria_CRM.pdf`](docs/Informe_auditoria_CRM.pdf) | Conclusiones para quien decide |
+| [`auditoria.ipynb`](notebooks/auditoria.ipynb) | 54 reglas de calidad, índice, correcciones y cálculos |
+| [`extraccion_salesforce_campanas.xlsx`](data/extraccion_salesforce_campanas.xlsx) | Datos de partida |
 
-Para ejecutarlo: `pip install -r requirements.txt` y abrir el notebook.
+Instala las dependencias con `python -m pip install -r requirements.txt` desde la raíz del proyecto y ejecuta el notebook desde `notebooks/`.
